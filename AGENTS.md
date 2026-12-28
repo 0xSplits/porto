@@ -1,6 +1,4 @@
-# CLAUDE.md
-
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+# AGENTS.md
 
 ## Mandatory GitHub Interaction Rules
 
@@ -97,7 +95,7 @@ foundryup --install nightly    # Foundry setup
 forge build --config-path ./contracts/account/foundry.toml
 forge test --config-path ./contracts/account/foundry.toml
 
-# Demo contracts  
+# Demo contracts
 forge build --config-path ./contracts/demo/foundry.toml
 forge test --config-path ./contracts/demo/foundry.toml
 ```
@@ -246,7 +244,7 @@ Each file is a module. To add a new public module, create the file in the approp
     const encoded = Schema.encodeSync(MySchema)({ value: 255n })
     expect(encoded).toEqual({ value: '0xff' })
   })
-  
+
   // ❌ Bad: Unnecessary decode step
   test('behavior: encodes BigInt to hex', () => {
     const decoded = Schema.decodeUnknownSync(MySchema)({ value: '0xff' })
@@ -279,8 +277,8 @@ AI Assistants must follow the PR template:
 
 ### Areas Touched
 
-<!-- 
-Contextual list of areas of the project touched. 
+<!--
+Contextual list of areas of the project touched.
 
 Example:
 - Dialog (`apps/dialog`)
